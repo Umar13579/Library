@@ -1,0 +1,74 @@
+Test Input Cases
+
+Librarian:
+
+1
+
+Librarian Name: Umar Saeed
+Librarian Contact: 123
+Librarian ID: 1
+Librarian Salary: 100
+Librarian Username: umar
+Librarian Password:umar123
+
+2 
+
+Librarian Name:Asad Sohail
+Librarian Contact:1234
+Librarian ID:2
+Librarian Salary: 120
+Librarian Username: asad
+Librarian Password: asad123
+
+
+Book:
+
+1
+
+Book Title:book1
+Author Name:author1
+Book ISBN:1234567890123
+Quantity:3
+Category:new
+Genre:horror
+
+2
+
+Book Title:book2
+Author Name:author2
+Book ISBN:0987654321098
+Quantity:4
+Category:new
+Genre:comedy
+
+
+Borrower:
+
+1
+
+Borrower Name:Umar
+Borrower Contact:123-456-7890
+Borrower ID:1
+
+2
+
+Borrower Name:Asad
+Borrower Contact:098-765-4321
+Borrower ID:2
+
+
+Transaction:
+
+1
+
+Borrower ID:1
+Book ISBN:1234567890123
+Date: 11/25/2023
+Fine: 100
+
+2
+
+Borrower ID:2
+Book ISBN:0987654321098
+Date: 11/25/2023
+Fine: 100
